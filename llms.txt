@@ -1,0 +1,25 @@
+# Koura Web
+
+> Koura Web provides web and mobile application development services, including B2B development, e-commerce, cross-platform apps, and custom solutions.
+
+This website describes Koura Web's services, team, and contact information. It also includes articles about development and design, and a directory of towns in Koura District, Lebanon.
+
+## Main sections
+
+- [Home](https://koura.tech/): Introduction to Koura Web.
+- [Services](https://koura.tech/#services): Web, mobile, B2B, e-commerce, and custom development services.
+- [About](https://koura.tech/#about): Company introduction.
+- [Team](https://koura.tech/#team): Team members and roles.
+- [Contact](https://koura.tech/#contact): Contact information and inquiry form.
+
+## Articles
+
+- [Web app development](https://koura.tech/web-app-development.htm): Web application development.
+- [Mobile app development](https://koura.tech/mobile-app-development.htm): Mobile application development.
+- [UI and UX design](https://koura.tech/ui-ux-design.htm): User interface and user experience design.
+- [Artificial intelligence](https://koura.tech/artificial-intelligence.htm): Artificial intelligence.
+
+## Optional
+
+- [Koura District](https://koura.tech/#kouraDistrict): Links to information about local cities and towns.
+- [Sitemap](https://koura.tech/sitemap.xml): Website page index.
