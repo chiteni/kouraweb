@@ -1,21 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://koura.tech/</loc>
-  </url>
-  <url>
-    <loc>https://koura.tech/web-app-development.htm</loc>
-  </url>
-  <url>
-    <loc>https://koura.tech/mobile-app-development.htm</loc>
-  </url>
-  <url>
-    <loc>https://koura.tech/artificial-intelligence.htm</loc>
-  </url>
-  <url>
-    <loc>https://koura.tech/ui-ux-design.htm</loc>
-  </url>
-  <url>
-    <loc>https://koura.tech/top-5-trend.htm</loc>
-  </url>
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://koura.tech/</loc></url></urlset>
