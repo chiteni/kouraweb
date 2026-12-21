@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Follow Our Location | Koura Web</title>
+<meta name="description" content="View location information on a map.">
+<link rel="canonical" href="https://koura.tech/follow.html">
+<meta name="theme-color" content="#101713">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Koura Web">
+<meta property="og:title" content="Follow Our Location | Koura Web">
+<meta property="og:description" content="View location information on a map.">
+<meta property="og:url" content="https://koura.tech/follow.html">
+<meta property="og:image" content="https://koura.tech/assets/social.png">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html" aria-label="Koura Web home"><img class="mark" src="assets/olive-mark.webp" width="38" height="29" alt="">Koura<span>Web</span></a>
+<nav aria-label="Main navigation"><a href="index.html#services">Services</a><a href="index.html#about">About</a><a href="index.html#process">Process</a><a href="index.html#faq">FAQ</a></nav>
+<a class="button compact" href="index.html#contact">Get in touch</a>
+</div></header>
+<main id="main"><section class="page-hero"><div class="wrap"><p class="eyebrow">Koura Web</p><h1>Follow our location</h1></div></section><section class="section"><div class="wrap article-wrap"><div id="map" class="map-panel"></div><div id="contentInfo"></div><div id="mapContent"></div></div></section><script>
+            lLoaded = false;
+            function initAutocomplete() {
+                var today = new Date()
+                var curHr = today.getHours();
+                googleMapIsReady = true;
+                if (!lLoaded){
+                    lLoaded = true;
+                    requestAnimationFrame(function() {
+                        var lc = document.createElement('script'); 
+                        lc.type = 'text/javascript'; 
+                        lc.src = 'https://maps.googleapis.com/maps/api/js?key=AIzaSyDRwc2rzxze3xu9zUrqd5Kk5DaFKZU_QNE&callback=LoadMap&libraries=places&v=weekly';
+                        var s = document.getElementsByTagName('script')[0]; 
+                        s.parentNode.insertBefore(lc, s);
+                    });
+                }
+            
+            }
+            function startGoogleMap() {
+                var startMap = { lat: 42.3773759039077, lng: -71.24524054320742 };
+                if ((screen.width > 700) && (screen.width < 1400)){
+                    startMap = { lat: 42.2608014174772, lng: -71.80868881898476 };
+                }
+                else{
+                
+                }
+                const map = new google.maps.Map(document.getElementById("map"), {
+                    center: { lat: 42.3773759039077, lng: -71.24524054320742 },
+                    zoom: 9,
+                    mapTypeControl: false
+                });
+
+                myMap = map;
+
+                const marker2 = new google.maps.Marker({ map, anchorPoint: new google.maps.Point(0, -29), });
+                const marker = new google.maps.Marker({ map, anchorPoint: new google.maps.Point(0, -29), });
+               // if (screen.width > 700)
+                //setTimeout( function(){offsetCenter(myMap.getCenter(),+300,+100)},100);
+            }
+            initAutocomplete()
+            function LoadMap(){
+            startGoogleMap();
+        }
+        </script></main>
+<footer><div class="wrap bar"><a class="brand" href="index.html"><img class="mark" src="assets/olive-mark.webp" width="38" height="29" alt="">Koura<span>Web</span></a><p>© 2026 Koura Web</p></div></footer>
+</body>
+</html>

@@ -14,10 +14,10 @@ This website describes Koura Web's services, team, and contact information. It a
 
 ## Articles
 
-- [Web app development](https://koura.tech/web-app-development.htm): Web application development.
-- [Mobile app development](https://koura.tech/mobile-app-development.htm): Mobile application development.
-- [UI and UX design](https://koura.tech/ui-ux-design.htm): User interface and user experience design.
-- [Artificial intelligence](https://koura.tech/artificial-intelligence.htm): Artificial intelligence.
+- [Web app development](https://koura.tech/web-app-development.html): Web application development.
+- [Mobile app development](https://koura.tech/mobile-app-development.html): Mobile application development.
+- [UI and UX design](https://koura.tech/ui-ux-design.html): User interface and user experience design.
+- [Artificial intelligence](https://koura.tech/artificial-intelligence.html): Artificial intelligence.
 
 ## Optional
 
